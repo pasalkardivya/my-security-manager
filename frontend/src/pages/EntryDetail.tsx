@@ -194,7 +194,8 @@ export function EntryDetail() {
           {entry.notes && (
             <div className="grid gap-2 p-6 sm:grid-cols-[9rem_1fr]">
               <dt className="label mb-0">Notes</dt>
-              <dd className="whitespace-pre-wrap text-sm text-slate-300" dangerouslySetInnerHTML={{ __html: entry.notes }} />
+             
+              <dd className="white-pre-wrap text-sm text-slate-300"></dd>
             </div>
           )}
         </dl>
